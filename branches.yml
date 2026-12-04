@@ -907,3 +907,12 @@ branches:
     upstream: https://github.com/percona/pg_stat_monitor.git
     ref: 2.4.1
     src_subdir: .
+
+  # pldebugger — added by auto/sync-branches
+
+  - branch: pldebugger111
+    mode: md
+    version: "1.11"
+    upstream: https://github.com/EnterpriseDB/pldebugger.git
+    ref: v1.11
+    src_subdir: .
