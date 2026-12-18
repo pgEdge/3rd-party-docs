@@ -948,3 +948,30 @@ branches:
     upstream: https://github.com/cloudnative-pg/plugin-barman-cloud.git
     ref: v0.14.0
     src_subdir: web/versioned_docs/version-0.14.0
+
+  # PgBouncer — added by auto/sync-branches
+
+  - branch: pgbouncer1262
+    mode: md
+    version: "1.26.2"
+    upstream: https://github.com/pgbouncer/pgbouncer.git
+    ref: pgbouncer_1_26_2
+    src_subdir: doc
+
+  # supautils — added by auto/sync-branches
+
+  - branch: supautils401
+    mode: md
+    version: "4.0.1"
+    upstream: https://github.com/supabase/supautils.git
+    ref: v4.0.1
+    src_subdir: .
+
+  # pgmq — added by auto/sync-branches
+
+  - branch: pgmq1132
+    mode: mkdocs
+    version: "1.13.2"
+    upstream: https://github.com/pgmq/pgmq.git
+    ref: v1.13.2
+    src_subdir: docs
