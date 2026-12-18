@@ -916,3 +916,35 @@ branches:
     upstream: https://github.com/EnterpriseDB/pldebugger.git
     ref: v1.11
     src_subdir: .
+
+  # CloudNativePG — added by auto/sync-branches
+
+  - branch: cnpg131
+    mode: md
+    version: "1.31"
+    upstream: https://github.com/cloudnative-pg/cloudnative-pg.git
+    ref: v1.31.0
+    src_subdir: docs/src
+
+  # Barman Cloud Plugin — added by auto/sync-branches
+
+  - branch: barmancloud0160
+    mode: md
+    version: "0.16.0"
+    upstream: https://github.com/cloudnative-pg/plugin-barman-cloud.git
+    ref: v0.16.0
+    src_subdir: web/versioned_docs/version-0.16.0
+
+  - branch: barmancloud0151
+    mode: md
+    version: "0.15.1"
+    upstream: https://github.com/cloudnative-pg/plugin-barman-cloud.git
+    ref: v0.15.1
+    src_subdir: web/versioned_docs/version-0.15.1
+
+  - branch: barmancloud0140
+    mode: md
+    version: "0.14.0"
+    upstream: https://github.com/cloudnative-pg/plugin-barman-cloud.git
+    ref: v0.14.0
+    src_subdir: web/versioned_docs/version-0.14.0
